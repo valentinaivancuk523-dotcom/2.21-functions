@@ -1,0 +1,14 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "android": "2.2091",
+    "win": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091"
+  },
+  "id": "valentina.preview-221",
+  "name": "2.21 Preview",
+  "version": "v1.0.0",
+  "developer": "Valentina",
+  "description": "2.21 preview buttons in the main menu"
+}
